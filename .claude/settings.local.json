@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(vercel *)",
+      "PowerShell(cd \"C:\\\\Users\\\\DCT\\\\Desktop\\\\Claude Projects\\\\專案1\\\\claude_code_treasure_game-initial\"; npx vite build; Write-Output \"EXIT:$LASTEXITCODE\")",
+      "Bash(npm install *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
